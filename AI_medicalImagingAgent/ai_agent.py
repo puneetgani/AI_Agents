@@ -1,5 +1,3 @@
-# # AIzaSyBO0Ph2tjmMiNCLW_ZNqaljnXwvW-rYR3Y
-
 import os
 import asyncio
 from PIL import Image as PILImage
