@@ -49,7 +49,11 @@ pip install streamlit python-dotenv google-generativeai
 # Add any other imports used by the specific script you run (for example, the OpenAI Agents SDK or Firecrawl).
 ```
 
-If a script reads the environment:
+If a script reads the environment, copy `.env.example` to `.env` and fill in the placeholders:
+
+```bash
+cp .env.example .env
+```
 
 ```bash
 GOOGLE_API_KEY=your_google_api_key_here
